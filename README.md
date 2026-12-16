@@ -7,6 +7,8 @@ It precomputes metalog-based BRDFs (e.g., measured materials from the [RGL datab
 The diploma thesis [The Fellowship of Metalog BSDFs](https://doi.org/10.34726/hss.2026.134821) [Hasbay 2026] is a precursor to the paper and covers some aspects in greater detail.
 BibTeX entries for both are in [CITATION.bib](CITATION.bib).
 
+This code has been awarded the [Graphics Replicability Stamp](http://www.replicabilitystamp.org#https-github-com-cg-tuwien-metalog-materials): it was independently verified to replicate results from the paper.
+
 With the focus on research, this code is not intended for production. We appreciate your feedback, questions, and reports of any issues you encounter; feel free to [contact us](https://www.cg.tuwien.ac.at/staff/HiroyukiSakai)!
 
 ## Requirements
